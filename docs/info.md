@@ -8,13 +8,10 @@ You can also include images in this folder and reference them in the markdown. E
 -->
 
 ## How it works
-
-Explain how your project works
+How to correctly turn on an LED using a push button
 
 ## How to test
-
-Explain how to use your project
+Since it needs to be tested, we require a 4-terminal push-button, an input pin, and an LED; the push-button input should be connected to input I1, and the LED output should be connected to output O1.
 
 ## External hardware
-
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+No external hardware is needed.
